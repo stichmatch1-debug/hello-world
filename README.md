@@ -2,7 +2,7 @@
 
 A simple project to learn the GitHub pull request workflow.
 
-## Geting Started
+## Getting Started
 
 Clone the repo and run the script:
 
@@ -12,6 +12,6 @@ cd hello-world
 python3 hello.py
 ```
 
-## Contribuing
+## Contributing
 
 Contributions are welcome! Please open a pull request with your changes.
